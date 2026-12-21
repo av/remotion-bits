@@ -5,6 +5,8 @@ export { AnimatedCounter } from "./AnimatedCounter";
 export type { AnimatedCounterProps, AnimatedCounterTransitionProps } from "./AnimatedCounter";
 export { MatrixRain } from "./MatrixRain";
 export { GradientTransition } from "./GradientTransition";
+export { MotionBackground, paintMotionBackground, MOTION_BACKGROUNDS } from "./MotionBackground";
+export type { MotionBackgroundName, MotionBackgroundSpec } from "./MotionBackground";
 export { StaggeredMotion } from "./StaggeredMotion";
 export { ScrollingColumns } from "./ScrollingImages";
 export type { ScrollingColumnsProps, ScrollingColumnConfig } from "./ScrollingImages";

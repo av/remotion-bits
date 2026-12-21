@@ -1,0 +1,16 @@
+---
+title: Motion Background
+description: Looping full-bleed plates for titles and product stages.
+---
+
+`MotionBackground` paints one of 54 looping plates. Pass `name`. The loop is 8 seconds. Colors stay on ink `#100f0f`, bone `#f2f0e5`, and amber `#ec8b49`.
+
+```tsx
+import { MotionBackground } from "remotion-bits";
+
+export const Component: React.FC = () => (
+  <MotionBackground name="floor-grid" />
+);
+```
+
+The plates are backgrounds. Put type and product UI in a layer above them.

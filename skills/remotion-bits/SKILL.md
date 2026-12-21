@@ -102,6 +102,7 @@ npm run mcp:bits
 - `CodeBlock`: syntax-highlighted code reveal with line staggering, focus, and highlight regions. Use it for editor and code demo scenes. Avoid hand-rendering code lines unless the layout is intentionally custom.
 - `MatrixRain`: ready-made matrix-style text rain. Use it when the request is explicitly matrix or hacker-rain themed. Avoid using it as a generic particle background.
 - `GradientTransition`: animated CSS-gradient backgrounds and transitions. Use it when the motion is mostly background color and gradient evolution. Avoid replacing it with manual color interpolation unless the effect is not a gradient transition.
+- `MotionBackground`: 54 looping full-bleed backgrounds (`name` selects one). Use it for a startup-style plate under a title. Avoid it for text, charts, or one-shot transitions.
 - `StaggeredMotion`: shared sequencing primitive for repeated children. Use it for lists, grids, card stacks, and multi-element entrances. Avoid per-child frame math when the animation is just staggered transforms and opacity.
 - `Particles` and particle system primitives: use `Particles`, `Spawner`, and `Behavior` for ambient motion, fountains, snow, fireflies, and field effects. Avoid them for text sequencing or layout transitions.
 - `Scene3D`: camera, steps, and 3D spatial composition. Use it when the request feels like a presentation, flythrough, multi-step walkthrough, or camera-driven showcase. Avoid rebuilding this with plain sequences if camera movement is central.
@@ -122,7 +123,7 @@ npm run mcp:bits
 - Text request: find a text bit, fetch it, then swap copy, timing, and split mode.
 - Counter request: find a counter example, then adapt values, labels, and particle accents.
 - Code request: find a code-block or typewriter example, then adapt the code sample and highlight regions.
-- Background request: find a gradient or particle example, then adapt palette, density, and duration.
+- Background request: find a motion-background bit first, then a gradient or particle example. Adapt the `name`, not the palette, unless the user asked for new colors.
 - Presentation request: find a `Scene3D` example first, then adapt step positions, titles, and card content before introducing any new primitives.
 
 ## Minimal Operational Examples

@@ -617,6 +617,2004 @@
     }
   },
   {
+    "exportName": "ArcSweep",
+    "id": "bit-arc-sweep",
+    "name": "Arc Sweep",
+    "description": "An amber arc draws itself around the frame.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/ArcSweep.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-arc-sweep",
+      "title": "Arc Sweep",
+      "description": "An amber arc draws itself around the frame.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/ArcSweep.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "BandSlide",
+    "id": "bit-band-slide",
+    "name": "Band Slide",
+    "description": "A wide bone band slides across ink.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/BandSlide.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-band-slide",
+      "title": "Band Slide",
+      "description": "A wide bone band slides across ink.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/BandSlide.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "BokehDepth",
+    "id": "bit-bokeh-depth",
+    "name": "Bokeh Depth",
+    "description": "Soft discs at three sizes drift on separate planes.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/BokehDepth.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-bokeh-depth",
+      "title": "Bokeh Depth",
+      "description": "Soft discs at three sizes drift on separate planes.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/BokehDepth.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "BoneWash",
+    "id": "bit-bone-wash",
+    "name": "Bone Wash",
+    "description": "A warm field with one ink shadow crossing it.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/BoneWash.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-bone-wash",
+      "title": "Bone Wash",
+      "description": "A warm field with one ink shadow crossing it.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/BoneWash.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "CausticLines",
+    "id": "bit-caustic-lines",
+    "name": "Caustic Lines",
+    "description": "Interference curves crawl across the plate.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/CausticLines.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-caustic-lines",
+      "title": "Caustic Lines",
+      "description": "Interference curves crawl across the plate.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/CausticLines.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "ChevronDrift",
+    "id": "bit-chevron-drift",
+    "name": "Chevron Drift",
+    "description": "Chevrons march in one direction.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/ChevronDrift.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-chevron-drift",
+      "title": "Chevron Drift",
+      "description": "Chevrons march in one direction.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/ChevronDrift.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "ConicBreathe",
+    "id": "bit-conic-breathe",
+    "name": "Conic Breathe",
+    "description": "A slow conic of ink and amber turns.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/ConicBreathe.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-conic-breathe",
+      "title": "Conic Breathe",
+      "description": "A slow conic of ink and amber turns.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/ConicBreathe.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "Constellation",
+    "id": "bit-constellation",
+    "name": "Constellation",
+    "description": "A fixed field of points with faint links.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/Constellation.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-constellation",
+      "title": "Constellation",
+      "description": "A fixed field of points with faint links.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/Constellation.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "ContourLines",
+    "id": "bit-contour-lines",
+    "name": "Contour Lines",
+    "description": "Topographic rings drift off center.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/ContourLines.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-contour-lines",
+      "title": "Contour Lines",
+      "description": "Topographic rings drift off center.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/ContourLines.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "CornerHeat",
+    "id": "bit-corner-heat",
+    "name": "Corner Heat",
+    "description": "Amber pools in one corner and swells.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/CornerHeat.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-corner-heat",
+      "title": "Corner Heat",
+      "description": "Amber pools in one corner and swells.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/CornerHeat.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DawnPlate",
+    "id": "bit-dawn-plate",
+    "name": "Dawn Plate",
+    "description": "The plate lifts from ink toward bone and back.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/DawnPlate.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-dawn-plate",
+      "title": "Dawn Plate",
+      "description": "The plate lifts from ink toward bone and back.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/DawnPlate.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DepthDots",
+    "id": "bit-depth-dots",
+    "name": "Depth Dots",
+    "description": "Dots swell and shrink as if on a wheel.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/DepthDots.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-depth-dots",
+      "title": "Depth Dots",
+      "description": "Dots swell and shrink as if on a wheel.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/DepthDots.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DiamondField",
+    "id": "bit-diamond-field",
+    "name": "Diamond Field",
+    "description": "Diamonds breathe in a staggered grid.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/DiamondField.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-diamond-field",
+      "title": "Diamond Field",
+      "description": "Diamonds breathe in a staggered grid.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/DiamondField.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DotLattice",
+    "id": "bit-dot-lattice",
+    "name": "Dot Lattice",
+    "description": "A lattice of dots carries a brightness wave.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/DotLattice.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-dot-lattice",
+      "title": "Dot Lattice",
+      "description": "A lattice of dots carries a brightness wave.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/DotLattice.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DualBloom",
+    "id": "bit-dual-bloom",
+    "name": "Dual Bloom",
+    "description": "Two amber blooms trade places.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/DualBloom.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-dual-bloom",
+      "title": "Dual Bloom",
+      "description": "Two amber blooms trade places.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/DualBloom.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "Eclipse",
+    "id": "bit-eclipse",
+    "name": "Eclipse",
+    "description": "An ink disc eats an amber glow, then releases it.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/Eclipse.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-eclipse",
+      "title": "Eclipse",
+      "description": "An ink disc eats an amber glow, then releases it.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/Eclipse.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "FloorGrid",
+    "id": "bit-floor-grid",
+    "name": "Floor Grid",
+    "description": "A perspective floor scrolls toward a vanishing point.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/FloorGrid.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-floor-grid",
+      "title": "Floor Grid",
+      "description": "A perspective floor scrolls toward a vanishing point.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/FloorGrid.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "FogBank",
+    "id": "bit-fog-bank",
+    "name": "Fog Bank",
+    "description": "Wide fog bands slide sideways.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/FogBank.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-fog-bank",
+      "title": "Fog Bank",
+      "description": "Wide fog bands slide sideways.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/FogBank.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "GapRing",
+    "id": "bit-gap-ring",
+    "name": "Gap Ring",
+    "description": "A ring with a gap turns.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/GapRing.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-gap-ring",
+      "title": "Gap Ring",
+      "description": "A ring with a gap turns.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/GapRing.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "GrainField",
+    "id": "bit-grain-field",
+    "name": "Grain Field",
+    "description": "Sparse bone grain on a still ink plate.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/GrainField.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-grain-field",
+      "title": "Grain Field",
+      "description": "Sparse bone grain on a still ink plate.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/GrainField.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "HalftoneSweep",
+    "id": "bit-halftone-sweep",
+    "name": "Halftone Sweep",
+    "description": "Halftone dots swell under a moving light.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/HalftoneSweep.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-halftone-sweep",
+      "title": "Halftone Sweep",
+      "description": "Halftone dots swell under a moving light.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/HalftoneSweep.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "HorizonGlow",
+    "id": "bit-horizon-glow",
+    "name": "Horizon Glow",
+    "description": "A low amber band breathes on a dark sky.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/HorizonGlow.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-horizon-glow",
+      "title": "Horizon Glow",
+      "description": "A low amber band breathes on a dark sky.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/HorizonGlow.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "HorizonGrid",
+    "id": "bit-horizon-grid",
+    "name": "Horizon Grid",
+    "description": "Sky, horizon, and a receding floor.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/HorizonGrid.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-horizon-grid",
+      "title": "Horizon Grid",
+      "description": "Sky, horizon, and a receding floor.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/HorizonGrid.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "InkDrift",
+    "id": "bit-ink-drift",
+    "name": "Ink Drift",
+    "description": "Two bone blooms drift on ink.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/InkDrift.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-ink-drift",
+      "title": "Ink Drift",
+      "description": "Two bone blooms drift on ink.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/InkDrift.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "InkStipple",
+    "id": "bit-ink-stipple",
+    "name": "Ink Stipple",
+    "description": "Ink dots thicken toward a drifting center.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/InkStipple.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-ink-stipple",
+      "title": "Ink Stipple",
+      "description": "Ink dots thicken toward a drifting center.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/InkStipple.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "InsetFrame",
+    "id": "bit-inset-frame",
+    "name": "Inset Frame",
+    "description": "An inset rectangle eases in and out.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/InsetFrame.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-inset-frame",
+      "title": "Inset Frame",
+      "description": "An inset rectangle eases in and out.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/InsetFrame.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "IsoPlaid",
+    "id": "bit-iso-plaid",
+    "name": "Iso Plaid",
+    "description": "Two diagonal rulings slide across each other.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/IsoPlaid.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-iso-plaid",
+      "title": "Iso Plaid",
+      "description": "Two diagonal rulings slide across each other.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/IsoPlaid.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LampSwing",
+    "id": "bit-lamp-swing",
+    "name": "Lamp Swing",
+    "description": "A lamp swings on a short arc.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/LampSwing.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-lamp-swing",
+      "title": "Lamp Swing",
+      "description": "A lamp swings on a short arc.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/LampSwing.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LightCurtain",
+    "id": "bit-light-curtain",
+    "name": "Light Curtain",
+    "description": "Vertical curtains of bone light.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/LightCurtain.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-light-curtain",
+      "title": "Light Curtain",
+      "description": "Vertical curtains of bone light.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/LightCurtain.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LightLeak",
+    "id": "bit-light-leak",
+    "name": "Light Leak",
+    "description": "A warm leak rotates out of the corner.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/LightLeak.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-light-leak",
+      "title": "Light Leak",
+      "description": "A warm leak rotates out of the corner.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/LightLeak.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "NodeDrift",
+    "id": "bit-node-drift",
+    "name": "Node Drift",
+    "description": "A handful of large nodes ease around the frame.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/NodeDrift.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-node-drift",
+      "title": "Node Drift",
+      "description": "A handful of large nodes ease around the frame.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/NodeDrift.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "OrbitPair",
+    "id": "bit-orbit-pair",
+    "name": "Orbit Pair",
+    "description": "Two rings turn in opposite directions.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/OrbitPair.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-orbit-pair",
+      "title": "Orbit Pair",
+      "description": "Two rings turn in opposite directions.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/OrbitPair.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "OrbitStack",
+    "id": "bit-orbit-stack",
+    "name": "Orbit Stack",
+    "description": "Five rings, one amber arc among them.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/OrbitStack.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-orbit-stack",
+      "title": "Orbit Stack",
+      "description": "Five rings, one amber arc among them.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/OrbitStack.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "OrderedDither",
+    "id": "bit-ordered-dither",
+    "name": "Ordered Dither",
+    "description": "A gradient held in a Bayer dot screen.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/OrderedDither.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-ordered-dither",
+      "title": "Ordered Dither",
+      "description": "A gradient held in a Bayer dot screen.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/OrderedDither.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "PaperFiber",
+    "id": "bit-paper-fiber",
+    "name": "Paper Fiber",
+    "description": "Short fibers on a bone sheet.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/PaperFiber.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-paper-fiber",
+      "title": "Paper Fiber",
+      "description": "Short fibers on a bone sheet.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/PaperFiber.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "PosterBlocks",
+    "id": "bit-poster-blocks",
+    "name": "Poster Blocks",
+    "description": "Large cells flicker between ink and bone.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/PosterBlocks.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-poster-blocks",
+      "title": "Poster Blocks",
+      "description": "Large cells flicker between ink and bone.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/PosterBlocks.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "PrismEdge",
+    "id": "bit-prism-edge",
+    "name": "Prism Edge",
+    "description": "Two offset rings, amber and bone.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/PrismEdge.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-prism-edge",
+      "title": "Prism Edge",
+      "description": "Two offset rings, amber and bone.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/PrismEdge.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "PulseRing",
+    "id": "bit-pulse-ring",
+    "name": "Pulse Ring",
+    "description": "A ring expands, fades, and starts again.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/PulseRing.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-pulse-ring",
+      "title": "Pulse Ring",
+      "description": "A ring expands, fades, and starts again.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/PulseRing.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "QuietCross",
+    "id": "bit-quiet-cross",
+    "name": "Quiet Cross",
+    "description": "A large cross drifts a little off center.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/QuietCross.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-quiet-cross",
+      "title": "Quiet Cross",
+      "description": "A large cross drifts a little off center.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/QuietCross.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "ReflectionBand",
+    "id": "bit-reflection-band",
+    "name": "Reflection Band",
+    "description": "A glossy band slides down the plate.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/ReflectionBand.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-reflection-band",
+      "title": "Reflection Band",
+      "description": "A glossy band slides down the plate.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/ReflectionBand.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "RipplePoint",
+    "id": "bit-ripple-point",
+    "name": "Ripple Point",
+    "description": "Rings leave a point that walks the plate.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/RipplePoint.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-ripple-point",
+      "title": "Ripple Point",
+      "description": "Rings leave a point that walks the plate.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/RipplePoint.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "RisingDust",
+    "id": "bit-rising-dust",
+    "name": "Rising Dust",
+    "description": "Sparse specks rise and wrap.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/RisingDust.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-rising-dust",
+      "title": "Rising Dust",
+      "description": "Sparse specks rise and wrap.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/RisingDust.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "RisoOffset",
+    "id": "bit-riso-offset",
+    "name": "Riso Offset",
+    "description": "Two misregistered discs, amber and ink.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/RisoOffset.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-riso-offset",
+      "title": "Riso Offset",
+      "description": "Two misregistered discs, amber and ink.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/RisoOffset.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "RuleLines",
+    "id": "bit-rule-lines",
+    "name": "Rule Lines",
+    "description": "A few hairlines, one of them traveling.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/RuleLines.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-rule-lines",
+      "title": "Rule Lines",
+      "description": "A few hairlines, one of them traveling.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/RuleLines.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "ShearStripes",
+    "id": "bit-shear-stripes",
+    "name": "Shear Stripes",
+    "description": "Wide stripes shear across the frame.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/ShearStripes.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-shear-stripes",
+      "title": "Shear Stripes",
+      "description": "Wide stripes shear across the frame.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/ShearStripes.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "ShutterWedge",
+    "id": "bit-shutter-wedge",
+    "name": "Shutter Wedge",
+    "description": "A soft wedge of light scans the circle.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/ShutterWedge.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-shutter-wedge",
+      "title": "Shutter Wedge",
+      "description": "A soft wedge of light scans the circle.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/ShutterWedge.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "SingleSpot",
+    "id": "bit-single-spot",
+    "name": "Single Spot",
+    "description": "One amber spot travels the width of the frame.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/SingleSpot.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-single-spot",
+      "title": "Single Spot",
+      "description": "One amber spot travels the width of the frame.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/SingleSpot.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "SlowBeam",
+    "id": "bit-slow-beam",
+    "name": "Slow Beam",
+    "description": "One thin beam rotates through the plate.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/SlowBeam.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-slow-beam",
+      "title": "Slow Beam",
+      "description": "One thin beam rotates through the plate.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/SlowBeam.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "SplitBlob",
+    "id": "bit-split-blob",
+    "name": "Split Blob",
+    "description": "One blob divides and comes back together.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/SplitBlob.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-split-blob",
+      "title": "Split Blob",
+      "description": "One blob divides and comes back together.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/SplitBlob.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "StackedHaze",
+    "id": "bit-stacked-haze",
+    "name": "Stacked Haze",
+    "description": "Three bone hazes drift at different heights.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/StackedHaze.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-stacked-haze",
+      "title": "Stacked Haze",
+      "description": "Three bone hazes drift at different heights.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/StackedHaze.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "TruchetTiles",
+    "id": "bit-truchet-tiles",
+    "name": "Truchet Tiles",
+    "description": "Quarter-circle tiles, a few of them turning.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/TruchetTiles.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-truchet-tiles",
+      "title": "Truchet Tiles",
+      "description": "Quarter-circle tiles, a few of them turning.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/TruchetTiles.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "TwinBlobs",
+    "id": "bit-twin-blobs",
+    "name": "Twin Blobs",
+    "description": "Two metaballs circle and merge.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/TwinBlobs.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-twin-blobs",
+      "title": "Twin Blobs",
+      "description": "Two metaballs circle and merge.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/TwinBlobs.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "VignetteBreathe",
+    "id": "bit-vignette-breathe",
+    "name": "Vignette Breathe",
+    "description": "The dark edge tightens and loosens.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/VignetteBreathe.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-vignette-breathe",
+      "title": "Vignette Breathe",
+      "description": "The dark edge tightens and loosens.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/VignetteBreathe.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "WaveLines",
+    "id": "bit-wave-lines",
+    "name": "Wave Lines",
+    "description": "Horizontal rules bend in a slow wave.",
+    "tags": [
+      "background",
+      "motion",
+      "loop"
+    ],
+    "duration": 240,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-background/WaveLines.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "motion-background"
+    ],
+    "registry": {
+      "name": "bit-wave-lines",
+      "title": "Wave Lines",
+      "description": "Horizontal rules bend in a slow wave.",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "motion-background"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-background/WaveLines.tsx"
+        }
+      ]
+    }
+  },
+  {
     "exportName": "Fireflies",
     "id": "bit-fireflies",
     "name": "Fireflies",

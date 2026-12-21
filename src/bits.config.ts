@@ -63,6 +63,7 @@ export type BitCategory =
   | 'text-animation'
   | 'motion-animation'
   | 'background-effects'
+  | 'motion-backgrounds'
   | 'particle-effects'
   | '3d-scenes'
   | 'hooks'
@@ -531,6 +532,22 @@ export const particles_utilities: BitMetadata = {
   apiReference: 'docs/src/content/docs/reference/particles-utilities.mdx',
 };
 
+export const motion_background: BitMetadata = {
+  id: 'motion-background',
+  name: 'Motion Background',
+  description: 'Looping full-bleed backgrounds for startup plates: fields, grids, signal, print, and light.',
+  category: 'motion-backgrounds',
+  tags: ['background', 'loop', 'motion', 'texture'],
+
+  componentName: 'MotionBackground',
+  componentPath: 'src/components/MotionBackground.tsx',
+
+  registryName: 'motion-background',
+  registryDependencies: [],
+
+  apiReference: 'docs/src/content/docs/reference/motion-background.mdx',
+};
+
 // ============================================================================
 // REGISTRY
 // ============================================================================
@@ -540,6 +557,7 @@ export const bits = {
   'type-writer': type_writer,
   'staggered-motion': staggered_motion,
   'gradient-transition': gradient_transition,
+  'motion-background': motion_background,
   'particle-system': particle_system,
   'scene-3d': scene_3d,
   'use-viewport-rect': use_viewport_rect,

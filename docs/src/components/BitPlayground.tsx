@@ -142,6 +142,7 @@ const compileUserCode = (
         MatrixRain,
         StaggeredMotion,
         GradientTransition,
+        MotionBackground,
         Particles,
         Spawner,
         Behavior,

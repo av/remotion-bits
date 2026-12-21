@@ -116,6 +116,20 @@ export default defineConfig({
         ],
       },
       {
+        name: "motion-background",
+        title: "Motion Background",
+        description: "Looping full-bleed backgrounds: fields, structure, signal, print, and light.",
+        type: "component",
+        add: "when-added",
+        dependencyResolution: "manual",
+        registryDependencies: [],
+        files: [
+          {
+            path: "src/components/MotionBackground.tsx",
+          },
+        ],
+      },
+      {
         name: "gradient-transition",
         title: "Gradient Transition",
         description: "Smooth CSS gradient transitions with intelligent interpolation (linear, radial, conic).",
