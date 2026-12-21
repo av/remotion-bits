@@ -623,6 +623,2170 @@ export const sharedBitInventory = [
     }
   },
   {
+    "exportName": "AgentGraph",
+    "id": "bit-agent-graph",
+    "name": "Agent Graph",
+    "description": "A layered node graph where pulses of light hand off between agents along curved edges",
+    "tags": [
+      "motion-background",
+      "structure",
+      "network",
+      "graph",
+      "agents",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/AgentGraph.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-agent-graph",
+      "title": "Agent Graph",
+      "description": "A layered node graph where pulses of light hand off between agents along curved edges",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/AgentGraph.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "AnamorphicFlare",
+    "id": "bit-anamorphic-flare",
+    "name": "Anamorphic Flare",
+    "description": "A light source crosses the frame trailing a long horizontal streak and a line of lens ghosts",
+    "tags": [
+      "motion-background",
+      "light",
+      "flare",
+      "lens",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/AnamorphicFlare.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-anamorphic-flare",
+      "title": "Anamorphic Flare",
+      "description": "A light source crosses the frame trailing a long horizontal streak and a line of lens ghosts",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/AnamorphicFlare.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "BentoGlow",
+    "id": "bit-bento-glow",
+    "name": "Bento Glow",
+    "description": "A bento grid of dark cards with light travelling underneath so the seams and edges glow",
+    "tags": [
+      "motion-background",
+      "structure",
+      "grid",
+      "cards",
+      "ui",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/BentoGlow.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-bento-glow",
+      "title": "Bento Glow",
+      "description": "A bento grid of dark cards with light travelling underneath so the seams and edges glow",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/BentoGlow.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "BrushedDial",
+    "id": "bit-brushed-dial",
+    "name": "Brushed Dial",
+    "description": "A circular brushed metal dial with an anisotropic highlight that turns full circle",
+    "tags": [
+      "motion-background",
+      "matter",
+      "metal",
+      "dial",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/BrushedDial.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-brushed-dial",
+      "title": "Brushed Dial",
+      "description": "A circular brushed metal dial with an anisotropic highlight that turns full circle",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/BrushedDial.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "Caustics",
+    "id": "bit-caustics",
+    "name": "Caustics",
+    "description": "Pool-floor caustic light shimmers across warm paper",
+    "tags": [
+      "motion-background",
+      "light",
+      "caustics",
+      "water",
+      "light-ground",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/Caustics.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-caustics",
+      "title": "Caustics",
+      "description": "Pool-floor caustic light shimmers across warm paper",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/Caustics.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "CircuitTrace",
+    "id": "bit-circuit-trace",
+    "name": "Circuit Trace",
+    "description": "Routed circuit traces with 45 degree turns carry pulses of light between pads",
+    "tags": [
+      "motion-background",
+      "structure",
+      "circuit",
+      "lines",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/CircuitTrace.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-circuit-trace",
+      "title": "Circuit Trace",
+      "description": "Routed circuit traces with 45 degree turns carry pulses of light between pads",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/CircuitTrace.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "ContourMap",
+    "id": "bit-contour-map",
+    "name": "Contour Map",
+    "description": "Topographic isolines shift over slow terrain while a band of light passes across the map",
+    "tags": [
+      "motion-background",
+      "structure",
+      "lines",
+      "topography",
+      "map",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/ContourMap.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-contour-map",
+      "title": "Contour Map",
+      "description": "Topographic isolines shift over slow terrain while a band of light passes across the map",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/ContourMap.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DappledLight",
+    "id": "bit-dappled-light",
+    "name": "Dappled Light",
+    "description": "Late sun through a window and swaying leaves falls across a warm plaster wall",
+    "tags": [
+      "motion-background",
+      "light",
+      "shadow",
+      "window",
+      "light-ground",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/DappledLight.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-dappled-light",
+      "title": "Dappled Light",
+      "description": "Late sun through a window and swaying leaves falls across a warm plaster wall",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/DappledLight.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DitherSun",
+    "id": "bit-dither-sun",
+    "name": "Dither Sun",
+    "description": "A low sun and its reflection drawn in three-tone ordered dither",
+    "tags": [
+      "motion-background",
+      "texture",
+      "dither",
+      "pixel",
+      "sun",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/DitherSun.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-dither-sun",
+      "title": "Dither Sun",
+      "description": "A low sun and its reflection drawn in three-tone ordered dither",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/DitherSun.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DotGlobe",
+    "id": "bit-dot-globe",
+    "name": "Dot Globe",
+    "description": "A rotating globe of dots with arcs that draw between points on its surface",
+    "tags": [
+      "motion-background",
+      "matter",
+      "globe",
+      "network",
+      "dots",
+      "canvas",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/DotGlobe.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-dot-globe",
+      "title": "Dot Globe",
+      "description": "A rotating globe of dots with arcs that draw between points on its surface",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/DotGlobe.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "DuneLight",
+    "id": "bit-dune-light",
+    "name": "Dune Light",
+    "description": "Raking low light moves across sharp-crested dunes seen from above",
+    "tags": [
+      "motion-background",
+      "light",
+      "terrain",
+      "sand",
+      "light-ground",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/DuneLight.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-dune-light",
+      "title": "Dune Light",
+      "description": "Raking low light moves across sharp-crested dunes seen from above",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/DuneLight.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "EmbeddingMap",
+    "id": "bit-embedding-map",
+    "name": "Embedding Map",
+    "description": "Clusters of points drift on a dark map while a query moves between them and links its neighbours",
+    "tags": [
+      "motion-background",
+      "structure",
+      "points",
+      "data",
+      "map",
+      "canvas",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/EmbeddingMap.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-embedding-map",
+      "title": "Embedding Map",
+      "description": "Clusters of points drift on a dark map while a query moves between them and links its neighbours",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/EmbeddingMap.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "EmberSmoke",
+    "id": "bit-ember-smoke",
+    "name": "Ember Smoke",
+    "description": "Domain-warped smoke lit from inside with amber, fading into an ink vignette",
+    "tags": [
+      "motion-background",
+      "light",
+      "smoke",
+      "atmosphere",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/EmberSmoke.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-ember-smoke",
+      "title": "Ember Smoke",
+      "description": "Domain-warped smoke lit from inside with amber, fading into an ink vignette",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/EmberSmoke.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "Engraving",
+    "id": "bit-engraving",
+    "name": "Engraving",
+    "description": "A lit sphere drawn in engraved hatch lines on warm paper as the light circles it",
+    "tags": [
+      "motion-background",
+      "texture",
+      "hatch",
+      "paper",
+      "light-ground",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/Engraving.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-engraving",
+      "title": "Engraving",
+      "description": "A lit sphere drawn in engraved hatch lines on warm paper as the light circles it",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/Engraving.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "FloorGrid",
+    "id": "bit-floor-grid",
+    "name": "Floor Grid",
+    "description": "A hairline floor grid glides toward the viewer and dissolves into a warm horizon haze",
+    "tags": [
+      "motion-background",
+      "structure",
+      "grid",
+      "perspective",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/FloorGrid.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-floor-grid",
+      "title": "Floor Grid",
+      "description": "A hairline floor grid glides toward the viewer and dissolves into a warm horizon haze",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/FloorGrid.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "FlowLines",
+    "id": "bit-flow-lines",
+    "name": "Flow Lines",
+    "description": "Hundreds of hairline streamlines follow a smooth field while light pulses travel along them",
+    "tags": [
+      "motion-background",
+      "structure",
+      "lines",
+      "flow",
+      "canvas",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/FlowLines.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-flow-lines",
+      "title": "Flow Lines",
+      "description": "Hundreds of hairline streamlines follow a smooth field while light pulses travel along them",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/FlowLines.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "FlutedGlass",
+    "id": "bit-fluted-glass",
+    "name": "Fluted Glass",
+    "description": "Warm light drifts behind a pane of reeded glass that bends it into soft vertical bands",
+    "tags": [
+      "motion-background",
+      "light",
+      "glass",
+      "refraction",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/FlutedGlass.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-fluted-glass",
+      "title": "Fluted Glass",
+      "description": "Warm light drifts behind a pane of reeded glass that bends it into soft vertical bands",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/FlutedGlass.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "GlassOrb",
+    "id": "bit-glass-orb",
+    "name": "Glass Orb",
+    "description": "A clear glass sphere drifts across a lit hairline field, flipping it through its lens",
+    "tags": [
+      "motion-background",
+      "matter",
+      "glass",
+      "refraction",
+      "sphere",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/GlassOrb.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-glass-orb",
+      "title": "Glass Orb",
+      "description": "A clear glass sphere drifts across a lit hairline field, flipping it through its lens",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/GlassOrb.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "GlassPanes",
+    "id": "bit-glass-panes",
+    "name": "Glass Panes",
+    "description": "Frosted glass panels float at different depths over moving warm light",
+    "tags": [
+      "motion-background",
+      "light",
+      "glass",
+      "depth",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/GlassPanes.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-glass-panes",
+      "title": "Glass Panes",
+      "description": "Frosted glass panels float at different depths over moving warm light",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/GlassPanes.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "GlowPillars",
+    "id": "bit-glow-pillars",
+    "name": "Glow Pillars",
+    "description": "Tall rounded pillars of graded light rise and settle in a slow wave over a reflective floor",
+    "tags": [
+      "motion-background",
+      "light",
+      "bars",
+      "gradient",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/GlowPillars.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-glow-pillars",
+      "title": "Glow Pillars",
+      "description": "Tall rounded pillars of graded light rise and settle in a slow wave over a reflective floor",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/GlowPillars.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "GlyphField",
+    "id": "bit-glyph-field",
+    "name": "Glyph Field",
+    "description": "A drifting noise field rendered in monospace glyphs, lit by a slow travelling glow",
+    "tags": [
+      "motion-background",
+      "texture",
+      "ascii",
+      "type",
+      "canvas",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/GlyphField.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-glyph-field",
+      "title": "Glyph Field",
+      "description": "A drifting noise field rendered in monospace glyphs, lit by a slow travelling glow",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/GlyphField.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "HalftoneMoon",
+    "id": "bit-halftone-moon",
+    "name": "Halftone Moon",
+    "description": "A two-screen halftone print of a lit sphere on warm paper as the light travels around it",
+    "tags": [
+      "motion-background",
+      "texture",
+      "halftone",
+      "print",
+      "light-ground",
+      "canvas",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/HalftoneMoon.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-halftone-moon",
+      "title": "Halftone Moon",
+      "description": "A two-screen halftone print of a lit sphere on warm paper as the light travels around it",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/HalftoneMoon.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "HaloRings",
+    "id": "bit-halo-rings",
+    "name": "Halo Rings",
+    "description": "Concentric dashed and partial arcs turn at different speeds around an off-centre point",
+    "tags": [
+      "motion-background",
+      "structure",
+      "rings",
+      "arcs",
+      "hud",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/HaloRings.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-halo-rings",
+      "title": "Halo Rings",
+      "description": "Concentric dashed and partial arcs turn at different speeds around an off-centre point",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/HaloRings.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "HorizonEclipse",
+    "id": "bit-horizon-eclipse",
+    "name": "Horizon Eclipse",
+    "description": "A planet limb catches a slow sweep of light, with a hairline rim and layered atmospheric halo",
+    "tags": [
+      "motion-background",
+      "light",
+      "horizon",
+      "planet",
+      "atmosphere",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/HorizonEclipse.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-horizon-eclipse",
+      "title": "Horizon Eclipse",
+      "description": "A planet limb catches a slow sweep of light, with a hairline rim and layered atmospheric halo",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/HorizonEclipse.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "InkBloom",
+    "id": "bit-ink-bloom",
+    "name": "Ink Bloom",
+    "description": "Watercolour pigment blooms open and recede on warm paper with darkened drying edges",
+    "tags": [
+      "motion-background",
+      "texture",
+      "watercolour",
+      "paper",
+      "light-ground",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/InkBloom.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-ink-bloom",
+      "title": "Ink Bloom",
+      "description": "Watercolour pigment blooms open and recede on warm paper with darkened drying edges",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/InkBloom.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "IsoBlocks",
+    "id": "bit-iso-blocks",
+    "name": "Iso Blocks",
+    "description": "An isometric field of columns rises and falls in a slow wave, lit amber at the crest",
+    "tags": [
+      "motion-background",
+      "structure",
+      "isometric",
+      "data",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/IsoBlocks.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-iso-blocks",
+      "title": "Iso Blocks",
+      "description": "An isometric field of columns rises and falls in a slow wave, lit amber at the crest",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/IsoBlocks.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LatentCloud",
+    "id": "bit-latent-cloud",
+    "name": "Latent Cloud",
+    "description": "A rotating point cloud that breathes between a sphere and a torus, lit by depth",
+    "tags": [
+      "motion-background",
+      "matter",
+      "points",
+      "3d",
+      "data",
+      "canvas",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/LatentCloud.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-latent-cloud",
+      "title": "Latent Cloud",
+      "description": "A rotating point cloud that breathes between a sphere and a torus, lit by depth",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/LatentCloud.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LavaDrift",
+    "id": "bit-lava-drift",
+    "name": "Lava Drift",
+    "description": "Gooey amber blobs merge and split like a slow lava lamp under a soft glow",
+    "tags": [
+      "motion-background",
+      "matter",
+      "blobs",
+      "liquid",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/LavaDrift.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-lava-drift",
+      "title": "Lava Drift",
+      "description": "Gooey amber blobs merge and split like a slow lava lamp under a soft glow",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/LavaDrift.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LedWall",
+    "id": "bit-led-wall",
+    "name": "LED Wall",
+    "description": "A soft gradient field quantized into rounded LED cells with a faint bloom",
+    "tags": [
+      "motion-background",
+      "texture",
+      "pixel",
+      "grid",
+      "led",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/LedWall.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-led-wall",
+      "title": "LED Wall",
+      "description": "A soft gradient field quantized into rounded LED cells with a faint bloom",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/LedWall.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LightLeak",
+    "id": "bit-light-leak",
+    "name": "Light Leak",
+    "description": "Warm film light leaks bloom in from the frame edge and burn out again with a faint gate flicker",
+    "tags": [
+      "motion-background",
+      "light",
+      "film",
+      "analog",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/LightLeak.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-light-leak",
+      "title": "Light Leak",
+      "description": "Warm film light leaks bloom in from the frame edge and burn out again with a faint gate flicker",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/LightLeak.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LightPillars",
+    "id": "bit-light-pillars",
+    "name": "Light Pillars",
+    "description": "Columns of amber light rise and drift behind a dark ridge line",
+    "tags": [
+      "motion-background",
+      "light",
+      "pillars",
+      "atmosphere",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/LightPillars.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-light-pillars",
+      "title": "Light Pillars",
+      "description": "Columns of amber light rise and drift behind a dark ridge line",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/LightPillars.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LightSlit",
+    "id": "bit-light-slit",
+    "name": "Light Slit",
+    "description": "A door-thin slit of light opens and narrows in the dark, spilling onto a reflective floor",
+    "tags": [
+      "motion-background",
+      "light",
+      "door",
+      "volumetric",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/LightSlit.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-light-slit",
+      "title": "Light Slit",
+      "description": "A door-thin slit of light opens and narrows in the dark, spilling onto a reflective floor",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/LightSlit.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LiquidChrome",
+    "id": "bit-liquid-chrome",
+    "name": "Liquid Chrome",
+    "description": "A molten metal surface reflects bands of warm studio light as it flows",
+    "tags": [
+      "motion-background",
+      "matter",
+      "chrome",
+      "metal",
+      "liquid",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/LiquidChrome.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-liquid-chrome",
+      "title": "Liquid Chrome",
+      "description": "A molten metal surface reflects bands of warm studio light as it flows",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/LiquidChrome.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "LowSun",
+    "id": "bit-low-sun",
+    "name": "Low Sun",
+    "description": "A soft sun sits low in a warm paper sky while thin haze bands drift across it",
+    "tags": [
+      "motion-background",
+      "light",
+      "sun",
+      "sky",
+      "light-ground",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/LowSun.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-low-sun",
+      "title": "Low Sun",
+      "description": "A soft sun sits low in a warm paper sky while thin haze bands drift across it",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/LowSun.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "MoireRings",
+    "id": "bit-moire-rings",
+    "name": "Moire Rings",
+    "description": "Two fields of hairline rings drift against each other and throw slow moire interference",
+    "tags": [
+      "motion-background",
+      "structure",
+      "moire",
+      "rings",
+      "optical",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/MoireRings.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-moire-rings",
+      "title": "Moire Rings",
+      "description": "Two fields of hairline rings drift against each other and throw slow moire interference",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/MoireRings.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "OrbitPlane",
+    "id": "bit-orbit-plane",
+    "name": "Orbit Plane",
+    "description": "Hairline orbits on a tilted plane with small bodies tracing them around a warm centre",
+    "tags": [
+      "motion-background",
+      "structure",
+      "orbit",
+      "rings",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/OrbitPlane.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-orbit-plane",
+      "title": "Orbit Plane",
+      "description": "Hairline orbits on a tilted plane with small bodies tracing them around a warm centre",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/OrbitPlane.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "PaperRelief",
+    "id": "bit-paper-relief",
+    "name": "Paper Relief",
+    "description": "Embossed paper relief whose raking light circles slowly, so the surface seems to turn",
+    "tags": [
+      "motion-background",
+      "texture",
+      "paper",
+      "relief",
+      "light-ground",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/PaperRelief.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-paper-relief",
+      "title": "Paper Relief",
+      "description": "Embossed paper relief whose raking light circles slowly, so the surface seems to turn",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/PaperRelief.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "PenPlot",
+    "id": "bit-pen-plot",
+    "name": "Pen Plot",
+    "description": "Plotter-drawn concentric loops wobble on warm paper with one ring inked in amber",
+    "tags": [
+      "motion-background",
+      "texture",
+      "plotter",
+      "lines",
+      "light-ground",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/PenPlot.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-pen-plot",
+      "title": "Pen Plot",
+      "description": "Plotter-drawn concentric loops wobble on warm paper with one ring inked in amber",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/PenPlot.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "PlasmaCore",
+    "id": "bit-plasma-core",
+    "name": "Plasma Core",
+    "description": "A glowing core of turbulent filaments turns inside a sphere, ringed by a hairline orbit",
+    "tags": [
+      "motion-background",
+      "light",
+      "orb",
+      "sphere",
+      "core",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/PlasmaCore.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-plasma-core",
+      "title": "Plasma Core",
+      "description": "A glowing core of turbulent filaments turns inside a sphere, ringed by a hairline orbit",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/PlasmaCore.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "PortalTunnel",
+    "id": "bit-portal-tunnel",
+    "name": "Portal Tunnel",
+    "description": "Rounded frames recede endlessly toward a warm vanishing point",
+    "tags": [
+      "motion-background",
+      "structure",
+      "tunnel",
+      "depth",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/PortalTunnel.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-portal-tunnel",
+      "title": "Portal Tunnel",
+      "description": "Rounded frames recede endlessly toward a warm vanishing point",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/PortalTunnel.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "RadarSweep",
+    "id": "bit-radar-sweep",
+    "name": "Radar Sweep",
+    "description": "A polar grid swept by a soft amber beam that wakes up targets as it passes",
+    "tags": [
+      "motion-background",
+      "structure",
+      "radar",
+      "polar",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/RadarSweep.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-radar-sweep",
+      "title": "Radar Sweep",
+      "description": "A polar grid swept by a soft amber beam that wakes up targets as it passes",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/RadarSweep.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "RegistrationGrid",
+    "id": "bit-registration-grid",
+    "name": "Registration Grid",
+    "description": "A hairline grid with registration crosses, lit by a soft scanning band",
+    "tags": [
+      "motion-background",
+      "structure",
+      "grid",
+      "blueprint",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/RegistrationGrid.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-registration-grid",
+      "title": "Registration Grid",
+      "description": "A hairline grid with registration crosses, lit by a soft scanning band",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/RegistrationGrid.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "Ridgelines",
+    "id": "bit-ridgelines",
+    "name": "Ridgelines",
+    "description": "Stacked signal ridgelines rise in the middle of the frame and roll like a slow pulse",
+    "tags": [
+      "motion-background",
+      "structure",
+      "lines",
+      "signal",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/Ridgelines.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-ridgelines",
+      "title": "Ridgelines",
+      "description": "Stacked signal ridgelines rise in the middle of the frame and roll like a slow pulse",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/Ridgelines.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "RisoShapes",
+    "id": "bit-riso-shapes",
+    "name": "Riso Shapes",
+    "description": "Two-ink risograph shapes drift and overprint on warm paper with slight misregistration",
+    "tags": [
+      "motion-background",
+      "texture",
+      "print",
+      "riso",
+      "light-ground",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/RisoShapes.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-riso-shapes",
+      "title": "Riso Shapes",
+      "description": "Two-ink risograph shapes drift and overprint on warm paper with slight misregistration",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/RisoShapes.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "ServerHall",
+    "id": "bit-server-hall",
+    "name": "Server Hall",
+    "description": "A slow dolly down a dark corridor of racks with amber status lights",
+    "tags": [
+      "motion-background",
+      "structure",
+      "perspective",
+      "corridor",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/ServerHall.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-server-hall",
+      "title": "Server Hall",
+      "description": "A slow dolly down a dark corridor of racks with amber status lights",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/ServerHall.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "SignalDots",
+    "id": "bit-signal-dots",
+    "name": "Signal Dots",
+    "description": "A field of dots swells and dims as two ripples spread and interfere across it",
+    "tags": [
+      "motion-background",
+      "structure",
+      "dots",
+      "ripple",
+      "grid",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/SignalDots.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-signal-dots",
+      "title": "Signal Dots",
+      "description": "A field of dots swells and dims as two ripples spread and interfere across it",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/SignalDots.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "SilkFold",
+    "id": "bit-silk-fold",
+    "name": "Silk Fold",
+    "description": "Heavy satin folds roll slowly under a soft key light",
+    "tags": [
+      "motion-background",
+      "matter",
+      "fabric",
+      "silk",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/SilkFold.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-silk-fold",
+      "title": "Silk Fold",
+      "description": "Heavy satin folds roll slowly under a soft key light",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/SilkFold.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "SoftBloom",
+    "id": "bit-soft-bloom",
+    "name": "Soft Bloom",
+    "description": "Three large out-of-focus blooms orbit slowly over ink, the classic quiet hero background",
+    "tags": [
+      "motion-background",
+      "light",
+      "gradient",
+      "bloom",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/SoftBloom.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-soft-bloom",
+      "title": "Soft Bloom",
+      "description": "Three large out-of-focus blooms orbit slowly over ink, the classic quiet hero background",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/SoftBloom.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "StageLight",
+    "id": "bit-stage-light",
+    "name": "Stage Light",
+    "description": "A single swaying spotlight cuts through haze and pools on a dark floor",
+    "tags": [
+      "motion-background",
+      "light",
+      "spotlight",
+      "volumetric",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/StageLight.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-stage-light",
+      "title": "Stage Light",
+      "description": "A single swaying spotlight cuts through haze and pools on a dark floor",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/StageLight.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "StringRibbon",
+    "id": "bit-string-ribbon",
+    "name": "String Ribbon",
+    "description": "A twisted ribbon drawn from a hundred hairline strings that folds through itself",
+    "tags": [
+      "motion-background",
+      "structure",
+      "lines",
+      "ribbon",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/StringRibbon.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-string-ribbon",
+      "title": "String Ribbon",
+      "description": "A twisted ribbon drawn from a hundred hairline strings that folds through itself",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/StringRibbon.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "Sunburst",
+    "id": "bit-sunburst",
+    "name": "Sunburst",
+    "description": "Hundreds of hairline rays fan up from below the frame while bands of light rotate through them",
+    "tags": [
+      "motion-background",
+      "structure",
+      "rays",
+      "light",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/Sunburst.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-sunburst",
+      "title": "Sunburst",
+      "description": "Hundreds of hairline rays fan up from below the frame while bands of light rotate through them",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/Sunburst.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "TileFlip",
+    "id": "bit-tile-flip",
+    "name": "Tile Flip",
+    "description": "A mosaic of dark tiles flips in a diagonal wave to reveal their amber backs",
+    "tags": [
+      "motion-background",
+      "structure",
+      "tiles",
+      "3d",
+      "mosaic",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/TileFlip.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-tile-flip",
+      "title": "Tile Flip",
+      "description": "A mosaic of dark tiles flips in a diagonal wave to reveal their amber backs",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/TileFlip.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "TokenStream",
+    "id": "bit-token-stream",
+    "name": "Token Stream",
+    "description": "Rows of monospace tokens stream past at different speeds, with a few lit in amber",
+    "tags": [
+      "motion-background",
+      "texture",
+      "type",
+      "tokens",
+      "text",
+      "canvas",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/TokenStream.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-token-stream",
+      "title": "Token Stream",
+      "description": "Rows of monospace tokens stream past at different speeds, with a few lit in amber",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/TokenStream.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "VoiceWave",
+    "id": "bit-voice-wave",
+    "name": "Voice Wave",
+    "description": "A calm voice waveform of rounded bars breathes in the centre of the frame over a soft glow",
+    "tags": [
+      "motion-background",
+      "structure",
+      "audio",
+      "voice",
+      "waveform",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/VoiceWave.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-voice-wave",
+      "title": "Voice Wave",
+      "description": "A calm voice waveform of rounded bars breathes in the centre of the frame over a soft glow",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/VoiceWave.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "WindowLight",
+    "id": "bit-window-light",
+    "name": "Window Light",
+    "description": "Slatted light falls through a dark room, catching drifting dust in each beam",
+    "tags": [
+      "motion-background",
+      "light",
+      "volumetric",
+      "dust",
+      "atmosphere",
+      "shader",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/WindowLight.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [],
+    "registry": {
+      "name": "bit-window-light",
+      "title": "Window Light",
+      "description": "Slatted light falls through a dark room, catching drifting dust in each beam",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/WindowLight.tsx"
+        }
+      ]
+    }
+  },
+  {
+    "exportName": "WireTorus",
+    "id": "bit-wire-torus",
+    "name": "Wire Torus",
+    "description": "A large hairline torus turns slowly through the frame, fading with depth",
+    "tags": [
+      "motion-background",
+      "structure",
+      "wireframe",
+      "3d",
+      "canvas",
+      "loop"
+    ],
+    "duration": 300,
+    "width": 1920,
+    "height": 1080,
+    "sourcePath": "docs/src/bits/examples/motion-backgrounds/WireTorus.tsx",
+    "componentNames": [
+      "Component"
+    ],
+    "registryDependencies": [
+      "use-viewport-rect"
+    ],
+    "registry": {
+      "name": "bit-wire-torus",
+      "title": "Wire Torus",
+      "description": "A large hairline torus turns slowly through the frame, fading with depth",
+      "type": "bit",
+      "add": "when-needed",
+      "registryDependencies": [
+        "use-viewport-rect"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "docs/src/bits/examples/motion-backgrounds/WireTorus.tsx"
+        }
+      ]
+    }
+  },
+  {
     "exportName": "Fireflies",
     "id": "bit-fireflies",
     "name": "Fireflies",
