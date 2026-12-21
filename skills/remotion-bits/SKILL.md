@@ -80,7 +80,7 @@ npm run mcp:bits
 
 ## How To Search Well
 
-- Search by the visual outcome: `flying camera through cards`, `counter with confetti`, `typewriter terminal`, `gradient background`, `staggered grid reveal`.
+- Search by the visual outcome: `flying camera through cards`, `counter with confetti`, `typewriter terminal`, `gradient background`, `motion background`, `staggered grid reveal`.
 - Add tags when the shape is obvious: `scene-3d`, `text`, `particles`, `gradient`, `code`, `counter`.
 - Fetch one strong match and one backup when the request is ambiguous.
 - Prefer the example with the fewest moving parts that still satisfies the request.

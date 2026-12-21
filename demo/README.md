@@ -22,6 +22,17 @@ This will open the Remotion Studio where you can:
 - Tweak component properties using the controls panel
 - See changes instantly without reloading
 
+## Motion Backgrounds Film
+
+The motion backgrounds have their own entry point, separate from the default Root:
+
+```bash
+npx remotion studio src/motion-film/index.ts
+npx remotion render src/motion-film/index.ts MotionBackgroundsFilm out/motion-backgrounds.mp4
+```
+
+Compositions: `MotionBackgroundsFilm` (the presentation film), `MotionBackgroundPlate` (one plate, pass `--props='{"id":"plasma-core"}'`) and `MotionBackgroundContact` (one frame per plate, for review stills).
+
 ## Available Components
 
 ### TextTransition

@@ -1,3 +1,9 @@
+### Unreleased
+
+- Feature: Added 56 Motion Backgrounds bits - self-contained looping full-bleed plates (shader, canvas, SVG and CSS) in the remotion-bits palette, tagged `motion-background`
+- Docs: Added a documentation page and playground for each Motion Backgrounds bit, plus a Motion Backgrounds sidebar category
+- Demo: Added a separate Remotion entry (`demo/src/motion-film`) with a presentation film of the set
+
 ### v0.2.1
 
 - Feature: Added Bar Chart bit - horizontal bars growing in with staggered labels and counting values
